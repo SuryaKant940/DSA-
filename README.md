@@ -54,6 +54,7 @@
 | [0070-climbing-stairs](https://github.com/SuryaKant940/DSA-/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/SuryaKant940/DSA-/tree/master/0072-edit-distance) |
 | [0119-pascals-triangle-ii](https://github.com/SuryaKant940/DSA-/tree/master/0119-pascals-triangle-ii) |
+| [0338-counting-bits](https://github.com/SuryaKant940/DSA-/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/SuryaKant940/DSA-/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -105,6 +106,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/SuryaKant940/DSA-/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/SuryaKant940/DSA-/tree/master/0338-counting-bits) |
 ## Recursion
 |  |
 | ------- |
