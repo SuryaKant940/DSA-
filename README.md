@@ -37,6 +37,7 @@
 | [0014-longest-common-prefix](https://github.com/SuryaKant940/DSA-/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/SuryaKant940/DSA-/tree/master/0015-3sum) |
 | [0040-combination-sum-ii](https://github.com/SuryaKant940/DSA-/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/SuryaKant940/DSA-/tree/master/0046-permutations) |
 | [0074-search-a-2d-matrix](https://github.com/SuryaKant940/DSA-/tree/master/0074-search-a-2d-matrix) |
 | [0119-pascals-triangle-ii](https://github.com/SuryaKant940/DSA-/tree/master/0119-pascals-triangle-ii) |
 | [0164-maximum-gap](https://github.com/SuryaKant940/DSA-/tree/master/0164-maximum-gap) |
@@ -128,6 +129,7 @@
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/SuryaKant940/DSA-/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/SuryaKant940/DSA-/tree/master/0046-permutations) |
 ## Linked List
 |  |
 | ------- |
