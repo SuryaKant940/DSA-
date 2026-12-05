@@ -112,6 +112,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/SuryaKant940/DSA-/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/SuryaKant940/DSA-/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
@@ -134,6 +135,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/SuryaKant940/DSA-/tree/master/0141-linked-list-cycle) |
+| [0206-reverse-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0206-reverse-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
