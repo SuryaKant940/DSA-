@@ -39,6 +39,7 @@
 | [0040-combination-sum-ii](https://github.com/SuryaKant940/DSA-/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/SuryaKant940/DSA-/tree/master/0046-permutations) |
 | [0074-search-a-2d-matrix](https://github.com/SuryaKant940/DSA-/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/SuryaKant940/DSA-/tree/master/0078-subsets) |
 | [0119-pascals-triangle-ii](https://github.com/SuryaKant940/DSA-/tree/master/0119-pascals-triangle-ii) |
 | [0164-maximum-gap](https://github.com/SuryaKant940/DSA-/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/SuryaKant940/DSA-/tree/master/0169-majority-element) |
@@ -106,6 +107,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/SuryaKant940/DSA-/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/SuryaKant940/DSA-/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/SuryaKant940/DSA-/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/SuryaKant940/DSA-/tree/master/0338-counting-bits) |
@@ -133,6 +135,7 @@
 | ------- |
 | [0040-combination-sum-ii](https://github.com/SuryaKant940/DSA-/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/SuryaKant940/DSA-/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/SuryaKant940/DSA-/tree/master/0078-subsets) |
 ## Linked List
 |  |
 | ------- |
