@@ -22,6 +22,7 @@
 | [0141-linked-list-cycle](https://github.com/SuryaKant940/DSA-/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/SuryaKant940/DSA-/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SuryaKant940/DSA-/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0234-palindrome-linked-list) |
 | [0455-assign-cookies](https://github.com/SuryaKant940/DSA-/tree/master/0455-assign-cookies) |
 | [0633-sum-of-square-numbers](https://github.com/SuryaKant940/DSA-/tree/master/0633-sum-of-square-numbers) |
 ## Binary Search
@@ -117,6 +118,7 @@
 | ------- |
 | [0050-powx-n](https://github.com/SuryaKant940/DSA-/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/SuryaKant940/DSA-/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
@@ -143,6 +145,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/SuryaKant940/DSA-/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -203,6 +206,7 @@
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKant940/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/SuryaKant940/DSA-/tree/master/0225-implement-stack-using-queues) |
+| [0234-palindrome-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0234-palindrome-linked-list) |
 ## Design
 |  |
 | ------- |
