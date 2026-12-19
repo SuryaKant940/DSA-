@@ -90,6 +90,7 @@
 | [0072-edit-distance](https://github.com/SuryaKant940/DSA-/tree/master/0072-edit-distance) |
 | [0171-excel-sheet-column-number](https://github.com/SuryaKant940/DSA-/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/SuryaKant940/DSA-/tree/master/0205-isomorphic-strings) |
+| [0257-binary-tree-paths](https://github.com/SuryaKant940/DSA-/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/SuryaKant940/DSA-/tree/master/0290-word-pattern) |
 | [0409-longest-palindrome](https://github.com/SuryaKant940/DSA-/tree/master/0409-longest-palindrome) |
 ## Hash Table
@@ -136,6 +137,7 @@
 | [0040-combination-sum-ii](https://github.com/SuryaKant940/DSA-/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/SuryaKant940/DSA-/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/SuryaKant940/DSA-/tree/master/0078-subsets) |
+| [0257-binary-tree-paths](https://github.com/SuryaKant940/DSA-/tree/master/0257-binary-tree-paths) |
 ## Linked List
 |  |
 | ------- |
@@ -162,12 +164,14 @@
 | [0100-same-tree](https://github.com/SuryaKant940/DSA-/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/SuryaKant940/DSA-/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKant940/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/SuryaKant940/DSA-/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/SuryaKant940/DSA-/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/SuryaKant940/DSA-/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKant940/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/SuryaKant940/DSA-/tree/master/0257-binary-tree-paths) |
 | [0463-island-perimeter](https://github.com/SuryaKant940/DSA-/tree/master/0463-island-perimeter) |
 ## Breadth-First Search
 |  |
@@ -181,6 +185,7 @@
 | [0100-same-tree](https://github.com/SuryaKant940/DSA-/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/SuryaKant940/DSA-/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKant940/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/SuryaKant940/DSA-/tree/master/0257-binary-tree-paths) |
 ## Bucket Sort
 |  |
 | ------- |
