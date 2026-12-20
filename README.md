@@ -23,6 +23,7 @@
 | [0189-rotate-array](https://github.com/SuryaKant940/DSA-/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SuryaKant940/DSA-/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0234-palindrome-linked-list) |
+| [0349-intersection-of-two-arrays](https://github.com/SuryaKant940/DSA-/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/SuryaKant940/DSA-/tree/master/0455-assign-cookies) |
 | [0633-sum-of-square-numbers](https://github.com/SuryaKant940/DSA-/tree/master/0633-sum-of-square-numbers) |
 ## Binary Search
@@ -30,6 +31,7 @@
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/SuryaKant940/DSA-/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/SuryaKant940/DSA-/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/SuryaKant940/DSA-/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/SuryaKant940/DSA-/tree/master/0633-sum-of-square-numbers) |
 ## Array
 |  |
@@ -47,6 +49,7 @@
 | [0189-rotate-array](https://github.com/SuryaKant940/DSA-/tree/master/0189-rotate-array) |
 | [0228-summary-ranges](https://github.com/SuryaKant940/DSA-/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/SuryaKant940/DSA-/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/SuryaKant940/DSA-/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/SuryaKant940/DSA-/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/SuryaKant940/DSA-/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/SuryaKant940/DSA-/tree/master/0566-reshape-the-matrix) |
@@ -77,6 +80,7 @@
 | [0164-maximum-gap](https://github.com/SuryaKant940/DSA-/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/SuryaKant940/DSA-/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/SuryaKant940/DSA-/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/SuryaKant940/DSA-/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/SuryaKant940/DSA-/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
@@ -105,6 +109,7 @@
 | [0205-isomorphic-strings](https://github.com/SuryaKant940/DSA-/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/SuryaKant940/DSA-/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/SuryaKant940/DSA-/tree/master/0290-word-pattern) |
+| [0349-intersection-of-two-arrays](https://github.com/SuryaKant940/DSA-/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/SuryaKant940/DSA-/tree/master/0409-longest-palindrome) |
 ## Bit Manipulation
 |  |
