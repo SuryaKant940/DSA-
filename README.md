@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/SuryaKant940/DSA-/tree/master/0015-3sum) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/SuryaKant940/DSA-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0141-linked-list-cycle](https://github.com/SuryaKant940/DSA-/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/SuryaKant940/DSA-/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SuryaKant940/DSA-/tree/master/0202-happy-number) |
@@ -43,6 +44,7 @@
 | [0046-permutations](https://github.com/SuryaKant940/DSA-/tree/master/0046-permutations) |
 | [0074-search-a-2d-matrix](https://github.com/SuryaKant940/DSA-/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/SuryaKant940/DSA-/tree/master/0078-subsets) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/SuryaKant940/DSA-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0119-pascals-triangle-ii](https://github.com/SuryaKant940/DSA-/tree/master/0119-pascals-triangle-ii) |
 | [0164-maximum-gap](https://github.com/SuryaKant940/DSA-/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/SuryaKant940/DSA-/tree/master/0169-majority-element) |
