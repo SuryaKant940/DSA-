@@ -21,6 +21,7 @@
 | [0015-3sum](https://github.com/SuryaKant940/DSA-/tree/master/0015-3sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/SuryaKant940/DSA-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0141-linked-list-cycle](https://github.com/SuryaKant940/DSA-/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/SuryaKant940/DSA-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/SuryaKant940/DSA-/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SuryaKant940/DSA-/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0234-palindrome-linked-list) |
@@ -106,6 +107,7 @@
 | [0001-two-sum](https://github.com/SuryaKant940/DSA-/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/SuryaKant940/DSA-/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/SuryaKant940/DSA-/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/SuryaKant940/DSA-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/SuryaKant940/DSA-/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/SuryaKant940/DSA-/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/SuryaKant940/DSA-/tree/master/0205-isomorphic-strings) |
@@ -153,6 +155,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/SuryaKant940/DSA-/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/SuryaKant940/DSA-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/SuryaKant940/DSA-/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
