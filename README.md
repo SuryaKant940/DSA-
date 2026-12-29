@@ -102,6 +102,7 @@
 | [0205-isomorphic-strings](https://github.com/SuryaKant940/DSA-/tree/master/0205-isomorphic-strings) |
 | [0257-binary-tree-paths](https://github.com/SuryaKant940/DSA-/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/SuryaKant940/DSA-/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/SuryaKant940/DSA-/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/SuryaKant940/DSA-/tree/master/0409-longest-palindrome) |
 ## Hash Table
 |  |
@@ -116,6 +117,7 @@
 | [0268-missing-number](https://github.com/SuryaKant940/DSA-/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/SuryaKant940/DSA-/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/SuryaKant940/DSA-/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/SuryaKant940/DSA-/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/SuryaKant940/DSA-/tree/master/0409-longest-palindrome) |
 ## Bit Manipulation
 |  |
@@ -142,6 +144,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SuryaKant940/DSA-/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/SuryaKant940/DSA-/tree/master/0383-ransom-note) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
