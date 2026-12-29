@@ -86,6 +86,7 @@
 | [0169-majority-element](https://github.com/SuryaKant940/DSA-/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/SuryaKant940/DSA-/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/SuryaKant940/DSA-/tree/master/0349-intersection-of-two-arrays) |
+| [0451-sort-characters-by-frequency](https://github.com/SuryaKant940/DSA-/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/SuryaKant940/DSA-/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
@@ -104,6 +105,7 @@
 | [0290-word-pattern](https://github.com/SuryaKant940/DSA-/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/SuryaKant940/DSA-/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/SuryaKant940/DSA-/tree/master/0409-longest-palindrome) |
+| [0451-sort-characters-by-frequency](https://github.com/SuryaKant940/DSA-/tree/master/0451-sort-characters-by-frequency) |
 ## Hash Table
 |  |
 | ------- |
@@ -119,6 +121,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/SuryaKant940/DSA-/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/SuryaKant940/DSA-/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/SuryaKant940/DSA-/tree/master/0409-longest-palindrome) |
+| [0451-sort-characters-by-frequency](https://github.com/SuryaKant940/DSA-/tree/master/0451-sort-characters-by-frequency) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -145,6 +148,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/SuryaKant940/DSA-/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/SuryaKant940/DSA-/tree/master/0383-ransom-note) |
+| [0451-sort-characters-by-frequency](https://github.com/SuryaKant940/DSA-/tree/master/0451-sort-characters-by-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -211,6 +215,7 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/SuryaKant940/DSA-/tree/master/0164-maximum-gap) |
+| [0451-sort-characters-by-frequency](https://github.com/SuryaKant940/DSA-/tree/master/0451-sort-characters-by-frequency) |
 ## Radix Sort
 |  |
 | ------- |
@@ -238,4 +243,8 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/SuryaKant940/DSA-/tree/master/0043-multiply-strings) |
 | [0566-reshape-the-matrix](https://github.com/SuryaKant940/DSA-/tree/master/0566-reshape-the-matrix) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/SuryaKant940/DSA-/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
