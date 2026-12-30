@@ -58,6 +58,7 @@
 | [0463-island-perimeter](https://github.com/SuryaKant940/DSA-/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/SuryaKant940/DSA-/tree/master/0566-reshape-the-matrix) |
 | [0860-lemonade-change](https://github.com/SuryaKant940/DSA-/tree/master/0860-lemonade-change) |
+| [3873-maximum-points-activated-with-one-addition](https://github.com/SuryaKant940/DSA-/tree/master/3873-maximum-points-activated-with-one-addition) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -122,6 +123,7 @@
 | [0383-ransom-note](https://github.com/SuryaKant940/DSA-/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/SuryaKant940/DSA-/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKant940/DSA-/tree/master/0451-sort-characters-by-frequency) |
+| [3873-maximum-points-activated-with-one-addition](https://github.com/SuryaKant940/DSA-/tree/master/3873-maximum-points-activated-with-one-addition) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -247,4 +249,8 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKant940/DSA-/tree/master/0451-sort-characters-by-frequency) |
+## Union-Find
+|  |
+| ------- |
+| [3873-maximum-points-activated-with-one-addition](https://github.com/SuryaKant940/DSA-/tree/master/3873-maximum-points-activated-with-one-addition) |
 <!---LeetCode Topics End-->
